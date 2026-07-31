@@ -14,7 +14,7 @@ function AppContent() {
   return (
     <div className={`app-container ${isChatOpen ? "chat-open" : ""}`}>
       <NavigationSidebar />
-      <WhatsappSidebar />
+      <WhatsAppSidebar /> {/* 👈 Corregido con A mayúscula */}
 
       <div className="contenido-Chat">
         <Routes>
