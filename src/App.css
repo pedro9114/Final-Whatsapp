@@ -49,33 +49,41 @@ html {
     font-weight: 300;
 }
 
-/* ==========================================
-   RESPONSIVIDAD PARA PANTALLAS CHICAS (Mobile)
-   ========================================== */
+
+.sidebar,
+.filters-container {
+    scrollbar-width: none;
+}
+
+.sidebar::-webkit-scrollbar,
+.filters-container::-webkit-scrollbar {
+    display: none; 
+}
+
+/* PANTALLAS CHICAS */
 @media (max-width: 768px) {
 
-    /* Oculta la barra de navegación vertical en celulares para ganar espacio */
+
     .navigation-sidebar {
         display: none;
     }
 
-    /* Oculta la barra lateral si hay un chat abierto */
+
     .app-container.chat-open .sidebar {
         display: none;
     }
 
-    /* Si NO hay chat abierto, muestra la barra lateral ocupando todo el ancho */
     .app-container:not(.chat-open) .sidebar {
         width: 100%;
         flex: 1;
     }
 
-    /* Oculta la pantalla de bienvenida vacía en mobile */
+
     .app-container:not(.chat-open) .contenido-Chat {
         display: none;
     }
 
-    /* Muestra el chat ocupando todo el ancho */
+
     .app-container.chat-open .contenido-Chat {
         width: 100%;
         display: flex;
