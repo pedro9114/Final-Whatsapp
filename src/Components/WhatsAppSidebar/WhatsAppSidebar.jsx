@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import { Link } from "react-router";
-import { MessagesContext } from "../../context/MessagesContext";
+import { MessagesContext } from "../../Context/MessagesContext";
 import "./WhatsAppSidebar.css";
 
 export default function WhatsappSidebar() {

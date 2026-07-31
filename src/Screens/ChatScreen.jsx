@@ -1,7 +1,7 @@
 import { useContext, useEffect } from "react";
 import { useParams, Link } from "react-router";
 import Messages from "../Components/Messages/Messages";
-import { MessagesContext } from "../context/MessagesContext";
+import { MessagesContext } from "../Context/MessagesContext";
 import "./ChatScreen.css";
 
 export default function ChatScreen() {

@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import { useParams, Link } from "react-router";
-import { MessagesContext } from "../context/MessagesContext";
+import { MessagesContext } from "../Context/MessagesContext";
 import "./ContactProfileScreen.css";
 
 export default function ContactProfileScreen() {

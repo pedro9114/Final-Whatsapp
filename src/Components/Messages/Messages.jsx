@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { MessagesContext } from "../../context/MessagesContext";
+import { MessagesContext } from "../../Context/MessagesContext";
 import "./Messages.css";
 
 export default function Messages({ contactId, mensajesDelContacto }) {
