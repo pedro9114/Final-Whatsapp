@@ -1,0 +1,16 @@
+[33mb2b1ee0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m app fix
+[33m5101b90[m appscc
+[33md2384c1[m Restore responsive mobile behavior for open chat
+[33mb446920[m Add responsive filter buttons and layout styles to App.css
+[33ma72ad7e[m fix menor
+[33m7d12161[m Fix WhatsAppSidebar JSX tag name
+[33md6e53b3[m Add vite config with react plugin
+[33m09a4e47[m Fix Context
+[33mc8d4969[m Fix file name capitalization for WhatsAppSidebar
+[33m5c50644[m Fix WhatsAppSidebar capitalization
+[33mf744d3e[m Fix case-sensitive import path for Context
+[33m1c21c3c[m Eliminar node_modules del repositorio
+[33mfd39980[m fix2
+[33m6ef95b0[m Fix vite build error
+[33m1c465ff[m Proyecto final
+[33m9f0ba9f[m first commit
