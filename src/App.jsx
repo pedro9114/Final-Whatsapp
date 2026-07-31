@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router";
-import { MessagesProvider } from "./context/MessagesContext";
+import { MessagesProvider } from "./Context/MessagesContext";
 import NavigationSidebar from "./Components/NavigationSidebar/NavigationSidebar";
 import WhatsappSidebar from "./Components/WhatsappSidebar/WhatsappSidebar";
 import ChatScreen from "./Screens/ChatScreen";
