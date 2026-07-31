@@ -6,6 +6,11 @@
     display: flex;
     flex-direction: column;
     height: 100%;
+    scrollbar-width: none;
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none;
 }
 
 .sidebar-top-row {
@@ -70,20 +75,27 @@
 
 .filters-container {
     display: flex;
+    align-items: center;
     padding: 10px 14px 14px 14px;
-    gap: 8px;
-    overflow-x: auto;
+    gap: 6px;
+    width: 100%;
 }
 
 .filter-pill {
+    flex: 1 1 auto;
+    min-width: 0;
     background-color: #202c33;
     color: #8696a0;
     border: none;
-    padding: 6px 12px;
+    padding: 6px 8px;
     border-radius: 16px;
-    font-size: 13px;
+    font-size: 12px;
     cursor: pointer;
     font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
 }
 
 .filter-pill.active {
