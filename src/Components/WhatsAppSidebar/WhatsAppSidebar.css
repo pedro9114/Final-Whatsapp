@@ -1,0 +1,157 @@
+.sidebar {
+    width: 30%;
+    max-width: 400px;
+    min-width: 300px;
+    background-color: #111b21;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.sidebar-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px 10px 20px;
+}
+
+.sidebar-brand {
+    color: #e9edef;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sidebar-actions-horizontal {
+    display: flex;
+    gap: 16px;
+}
+
+.action-h-btn {
+    background: none;
+    border: none;
+    color: #aebac1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+}
+
+.action-h-btn:hover {
+    color: #e9edef;
+}
+
+.search-container {
+    padding: 6px 14px;
+}
+
+.search-bar {
+    background-color: #202c33;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 12px;
+    height: 36px;
+    color: #8696a0;
+}
+
+.search-input {
+    background: none;
+    border: none;
+    outline: none;
+    color: #e9edef;
+    font-size: 14px;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: #8696a0;
+}
+
+.filters-container {
+    display: flex;
+    padding: 10px 14px 14px 14px;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.filter-pill {
+    background-color: #202c33;
+    color: #8696a0;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.filter-pill.active {
+    background-color: #0a332c;
+    color: #00a884;
+}
+
+.contacts-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.contact-item a {
+    display: flex;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #e9edef;
+    border-bottom: 1px solid #222e35;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-item a:hover {
+    background-color: #202c33;
+}
+
+.contact-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #667781;
+    flex-shrink: 0;
+}
+
+.contact-info-block {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contact-name-row, .contact-msg-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact-time-label {
+    font-size: 12px;
+    color: #8696a0;
+}
+
+.contact-msg-row small {
+    color: #8696a0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 180px;
+}
+
+.unread-badge {
+    background-color: #25d366;
+    color: #111b21;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}

@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0c1317;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    max-width: 2000px;
+    margin: 0 auto;
+    background-color: #111b21;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-Chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #0b141a;
+    position: relative;
+}
+
+.welcome-screen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8696a0;
+    text-align: center;
+    padding: 20px;
+    background-color: #222e35;
+}
+
+.welcome-screen h2 {
+    font-size: 18px;
+    font-weight: 300;
+}
+
+/* ==========================================
+   RESPONSIVIDAD PARA PANTALLAS CHICAS (Mobile)
+   ========================================== */
+@media (max-width: 768px) {
+
+    /* Oculta la barra de navegación vertical en celulares para ganar espacio */
+    .navigation-sidebar {
+        display: none;
+    }
+
+    /* Oculta la barra lateral si hay un chat abierto */
+    .app-container.chat-open .sidebar {
+        display: none;
+    }
+
+    /* Si NO hay chat abierto, muestra la barra lateral ocupando todo el ancho */
+    .app-container:not(.chat-open) .sidebar {
+        width: 100%;
+        flex: 1;
+    }
+
+    /* Oculta la pantalla de bienvenida vacía en mobile */
+    .app-container:not(.chat-open) .contenido-Chat {
+        display: none;
+    }
+
+    /* Muestra el chat ocupando todo el ancho */
+    .app-container.chat-open .contenido-Chat {
+        width: 100%;
+        display: flex;
+    }
+}

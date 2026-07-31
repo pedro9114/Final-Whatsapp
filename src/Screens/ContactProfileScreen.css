@@ -1,0 +1,98 @@
+.profile-screen-container {
+    flex: 1;
+    background-color: #0b141a;
+    color: #e9edef;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.profile-header {
+    height: 60px;
+    background-color: #202c33;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+    border-bottom: 1px solid #222d34;
+}
+
+.close-btn-link {
+    color: #8696a0;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.close-btn-link:hover {
+    background-color: #374248;
+    color: #e9edef;
+}
+
+.profile-header h2 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    max-width: 480px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.profile-avatar-large {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #6b7c85;
+    margin-bottom: 20px;
+}
+
+.profile-name {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+}
+
+.profile-phone {
+    color: #8696a0;
+    font-size: 14px;
+    margin: 0 0 25px 0;
+}
+
+.profile-card-section {
+    background-color: #111b21;
+    width: 100%;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.profile-card-section small {
+    color: #8696a0;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.profile-card-section p {
+    margin: 0;
+    font-size: 15px;
+    color: #e9edef;
+    word-break: break-word;
+}
