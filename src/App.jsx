@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router";
 import { MessagesProvider } from "./Context/MessagesContext";
 import NavigationSidebar from "./Components/NavigationSidebar/NavigationSidebar";
-import WhatsappSidebar from "./Components/WhatsAppSidebar/WhatsappSidebar";
+import WhatsAppSidebar from "./Components/WhatsAppSidebar/WhatsAppSidebar";
 import ChatScreen from "./Screens/ChatScreen";
 import ContactProfileScreen from "./Screens/ContactProfileScreen";
 import "./App.css";
