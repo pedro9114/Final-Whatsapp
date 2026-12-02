@@ -1,6 +1,7 @@
 import { useContext, useEffect, useState } from "react";
 import { useParams, Link, useNavigate } from "react-router";
 import { MessagesContext } from "../Context/MessagesContext";
+import Avatar from "../Components/Avatar/Avatar";
 import {
     getGroupById,
     updateGroupMemberRole,
@@ -136,9 +137,8 @@ export default function GroupProfileScreen() {
             </div>
 
             <div style={{ maxWidth: "560px", width: "100%", margin: "0 auto", padding: "32px 20px", display: "flex", flexDirection: "column", gap: "16px" }}>
-                {/* Cabecera visual estilo Info del contacto */}
                 <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "10px", marginBottom: "8px" }}>
-                    <div style={{ width: "120px", height: "120px", borderRadius: "50%", backgroundColor: "#667781" }}></div>
+                    <Avatar type="group" size={120} />
                     <h2 style={{ margin: 0, fontSize: "22px", fontWeight: "600" }}>{groupData.group.nombre}</h2>
                     <span style={{ color: "#8696a0", fontSize: "14px" }}>
                         Grupo · {groupData.members?.length || 0} miembros
@@ -151,7 +151,6 @@ export default function GroupProfileScreen() {
                     </div>
                 )}
 
-                {/* Tarjeta Descripción / Edición */}
                 <div style={{ backgroundColor: "#111b21", border: "1px solid #202c33", borderRadius: "10px", padding: "16px" }}>
                     <small style={{ color: "#8696a0", display: "block", marginBottom: "6px" }}>Descripción del grupo</small>
                     {canManage ? (
@@ -185,7 +184,6 @@ export default function GroupProfileScreen() {
                     )}
                 </div>
 
-                {/* Tarjeta Miembros y Roles */}
                 <div style={{ backgroundColor: "#111b21", border: "1px solid #202c33", borderRadius: "10px", padding: "16px", display: "flex", flexDirection: "column", gap: "14px" }}>
                     <small style={{ color: "#8696a0" }}>{groupData.members.length} miembros</small>
 
@@ -220,7 +218,7 @@ export default function GroupProfileScreen() {
                                     style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "10px", padding: "8px 0", borderBottom: "1px solid #202c33" }}
                                 >
                                     <div style={{ display: "flex", alignItems: "center", gap: "10px", minWidth: 0 }}>
-                                        <div style={{ width: "36px", height: "36px", borderRadius: "50%", backgroundColor: "#3b4a54", flexShrink: 0 }}></div>
+                                        <Avatar type="contact" size={36} />
                                         <div style={{ minWidth: 0 }}>
                                             <div style={{ fontSize: "14px", fontWeight: "500" }}>
                                                 {m.fk_id_usuario?.nombre || "Usuario"} {isSelf && "(Tú)"}
@@ -263,7 +261,6 @@ export default function GroupProfileScreen() {
                     </div>
                 </div>
 
-                {/* Botón eliminar grupo solo para el owner */}
                 {isOwner && (
                     <button
                         onClick={onDeleteGroup}

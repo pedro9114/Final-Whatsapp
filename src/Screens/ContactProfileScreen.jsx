@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import { useParams, Link } from "react-router";
 import { MessagesContext } from "../Context/MessagesContext";
+import Avatar from "../Components/Avatar/Avatar";
 import "./ContactProfileScreen.css";
 
 export default function ContactProfileScreen() {
@@ -26,7 +27,9 @@ export default function ContactProfileScreen() {
             </div>
 
             <div className="profile-content">
-                <div className="profile-avatar-large"></div>
+                <div style={{ marginBottom: "20px" }}>
+                    <Avatar type="contact" size={120} />
+                </div>
                 <h1 className="profile-name">{contacto.nombre}</h1>
 
                 <div className="profile-card-section">

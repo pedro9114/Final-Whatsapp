@@ -1,6 +1,7 @@
 import { useContext, useState } from "react";
 import { Link } from "react-router";
 import { MessagesContext } from "../../Context/MessagesContext";
+import Avatar from "../Avatar/Avatar";
 import "./WhatsAppSidebar.css";
 
 export default function WhatsappSidebar({ onToggleNav }) {
@@ -182,7 +183,7 @@ export default function WhatsappSidebar({ onToggleNav }) {
                     {filteredContacts.map((contacto) => (
                         <li key={contacto.id} className="contact-item">
                             <Link to={`/contact/${contacto.id}`}>
-                                <div className="contact-avatar"></div>
+                                <Avatar type="contact" size={48} />
                                 <div className="contact-info-block">
                                     <div className="contact-name-row">
                                         <strong>{contacto.nombre}</strong>
@@ -205,7 +206,7 @@ export default function WhatsappSidebar({ onToggleNav }) {
                     {filteredGroups.map((grupo) => (
                         <li key={grupo.id} className="contact-item">
                             <Link to={`/group/${grupo.id}`}>
-                                <div className="contact-avatar"></div>
+                                <Avatar type="group" size={48} />
                                 <div className="contact-info-block">
                                     <div className="contact-name-row">
                                         <strong>{grupo.nombre}</strong>

@@ -1,6 +1,7 @@
 import { useContext, useEffect, useState } from "react";
 import { useParams, Link, useNavigate } from "react-router";
 import Messages from "../Components/Messages/Messages";
+import Avatar from "../Components/Avatar/Avatar";
 import { MessagesContext } from "../Context/MessagesContext";
 import { getDirectMessages, sendDirectMessage, deleteDirectMessage } from "../services/api";
 import "./ChatScreen.css";
@@ -75,7 +76,7 @@ export default function ChatScreen() {
                     to={`/contact/${contact_id}/profile`}
                     style={{ textDecoration: "none", color: "inherit", display: "flex", alignItems: "center", gap: "10px", minWidth: 0 }}
                 >
-                    <div className="header-avatar"></div>
+                    <Avatar type="contact" size={40} />
                     <div className="chat-contact-info">
                         <h1 style={{ fontSize: "16px", margin: 0 }}>{contactoEncontrado?.nombre}</h1>
                         <small>{contactoEncontrado?.email}</small>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router";
 import Messages from "../Components/Messages/Messages";
+import Avatar from "../Components/Avatar/Avatar";
 import { getGroupById, sendGroupMessage, deleteGroupMessage } from "../services/api";
 import "./ChatScreen.css";
 
@@ -61,7 +62,7 @@ export default function GroupChatScreen() {
                     style={{ textDecoration: "none", color: "inherit", display: "flex", alignItems: "center", gap: "10px", minWidth: 0 }}
                     title="Ver información del grupo"
                 >
-                    <div className="header-avatar"></div>
+                    <Avatar type="group" size={40} />
                     <div className="chat-contact-info">
                         <h1 style={{ fontSize: "16px", margin: 0 }}>{groupData.group.nombre}</h1>
                         <small>{groupData.members?.length || 0} miembros — {groupData.group.descripcion}</small>
